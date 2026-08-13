@@ -1,0 +1,31 @@
+DIGITAL CLOCK SIMULATION
+========================
+
+Reset Applied
+Time = 00:00:00
+
+Clock Running...
+
+Time = 00:00:01
+Time = 00:00:02
+Time = 00:00:03
+Time = 00:00:04
+Time = 00:00:05
+Time = 00:00:06
+Time = 00:00:07
+Time = 00:00:08
+Time = 00:00:09
+Time = 00:00:10
+
+Minute Rollover:
+00:00:59 -> 00:01:00
+
+Hour Rollover:
+00:59:59 -> 01:00:00
+
+24-Hour Rollover:
+23:59:59 -> 00:00:00
+
+========================
+DIGITAL CLOCK TEST PASSED
+========================
